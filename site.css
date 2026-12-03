@@ -621,5 +621,5 @@ a { color: var(--mohawk); }
    featured card and their row. */
 .grid--technical {
   margin-top: 16px;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  grid-template-columns: 1fr;
 }
