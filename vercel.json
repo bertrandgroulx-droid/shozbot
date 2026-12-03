@@ -55,6 +55,16 @@
       "source": "/puzzling/:game([a-z-]+)",
       "destination": "/puzzling/:game/",
       "permanent": false
+    },
+    {
+      "source": "/real-estate-poc-seattle",
+      "destination": "/real-estate-poc-seattle/",
+      "permanent": false
+    },
+    {
+      "source": "/calgary-property-assessment-explainer",
+      "destination": "/calgary-property-assessment-explainer/",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -141,6 +151,22 @@
     {
       "source": "/puzzling/:path*",
       "destination": "https://bertrandgroulx-droid.github.io/puzzling-collection/:path*"
+    },
+    {
+      "source": "/real-estate-poc-seattle/",
+      "destination": "https://home-valuation-site.vercel.app/"
+    },
+    {
+      "source": "/real-estate-poc-seattle/:path*",
+      "destination": "https://home-valuation-site.vercel.app/:path*"
+    },
+    {
+      "source": "/calgary-property-assessment-explainer/",
+      "destination": "https://home-valuation-site.vercel.app/calgary"
+    },
+    {
+      "source": "/calgary-property-assessment-explainer/:path*",
+      "destination": "https://home-valuation-site.vercel.app/calgary/:path*"
     }
   ],
   "headers": [

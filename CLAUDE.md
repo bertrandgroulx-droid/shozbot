@@ -54,9 +54,18 @@ wherever each app actually is.
 | `/acronumbskull/` | `…github.io/acronumbskull` | yes |
 | `/would-you-rather/` | `…github.io/would-you-rather` | yes |
 | `/puzzling/` and `/puzzling/<game>/` | `…github.io/puzzling-collection` — one rewrite for the whole repo | yes |
+| `/real-estate-poc-seattle/` | `home-valuation-site.vercel.app/` (Vercel project in team shozbot; prefix stripped) | yes |
+| `/calgary-property-assessment-explainer/` (+ `guide`) | `home-valuation-site.vercel.app/calgary/` (prefix swapped for `/calgary`) | yes |
 
 `/<app>` without the trailing slash redirects to `/<app>/`, so relative links
 inside each app resolve correctly.
+
+**The two home-valuation apps (added 2026-12-03)** are not on the homepage and are
+hidden from search engines (their own site sends `X-Robots-Tag: noindex`). Their
+pages fetch data from paths under their own shozbot.com prefix, and send
+visitors of the old `home-valuation-site.vercel.app` addresses across with the
+same hostname-guarded redirect the other apps use. Their source is the private
+`home-valuation` and `home-valuation-site` repos.
 
 **A rewrite is a shop window, not a copy.** Vercel fetches each app from
 GitHub Pages on every request and serves it under shozbot.com. Two consequences
