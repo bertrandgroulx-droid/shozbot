@@ -1075,7 +1075,8 @@ only one with a build step.
   `tools/make-carousel.py` builds each one; Better Weather's is done
   (`assets/social/carousels/`, 2026-10-08) **and posted on 2026-10-10**.
   **Statterbrain's is built** (2026-10-26, `statterbrain-carousel.pdf`, seven
-  slides: cover on the Welcome page, one per tool, close), not yet posted.
+  slides: cover on the Welcome page, one per tool, close) **and posted**
+  (Bertrand, confirmed 2026-12-03).
   Two things differ from the Better Weather deck, both because it is a
   desktop app: the slides are **square** (the deck sets `size`; a landscape
   shot on a 4:5 slide left half of it empty), and **the screenshots were
@@ -1124,7 +1125,9 @@ only one with a build step.
   "A puzzle that makes your brain work is exercise. Fifteen minutes of
   recall and deduction during your morning coffee.", and the address last.
   The posting steps are in his Word document "Puzzling on LinkedIn" (sent in
-  chat, not in the repo).
+  chat, not in the repo). **Posted, and the email to The Sunday Magazine
+  sent** (Bertrand, confirmed 2026-12-03). All three decks of the series are
+  out; the next LinkedIn piece needs a new subject.
 
   **Three rules Bertrand set on the first cut, which hold for every deck.**
   The screen is the slide: title and one short line above, the screenshot
