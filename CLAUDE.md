@@ -77,6 +77,9 @@ line here after each change that reaches the live site, newest first. Read it
 before touching their rewrites or homepage cards. The full detail is in the
 commit history of `home-valuation-site`.
 
+- 2026-12-03: Calgary map works more like Google Maps: scroll or pinch to zoom,
+  drag anywhere to move, a clearer "Zoom to a box", dots that grow as you zoom.
+  Nothing changed on shozbot.com itself.
 - 2026-12-03: The Winnipeg version is retired for good, at Bertrand's request.
   It was taken off `home-valuation-site` (`/winnipeg` now returns "not valid")
   and its data deleted. Never add a Winnipeg app, card, rewrite or link here.
