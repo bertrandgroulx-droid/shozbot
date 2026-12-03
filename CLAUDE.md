@@ -69,6 +69,8 @@ visitors of the old `home-valuation-site.vercel.app` addresses across with the
 same hostname-guarded redirect the other apps use. Their source is the private
 `home-valuation` and `home-valuation-site` repos.
 
+**This file is not on the public site** (`.vercelignore`, Bertrand's ask 2026-12-03): it lived at shozbot.com/CLAUDE.md until then. Keep it listed there.
+
 **Property apps: what changed (news from the home-valuation project).** The
 Seattle and Calgary apps are built in a separate Claude project, which adds a
 line here after each change that reaches the live site, newest first. Read it
