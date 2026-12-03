@@ -60,8 +60,10 @@ wherever each app actually is.
 `/<app>` without the trailing slash redirects to `/<app>/`, so relative links
 inside each app resolve correctly.
 
-**The two home-valuation apps (added 2026-12-03)** are not on the homepage and are
-hidden from search engines (their own site sends `X-Robots-Tag: noindex`). Their
+**The two home-valuation apps (added 2026-12-03)** sit on the Technical shelf
+beside Statterbrain (cards added later the same day, Calgary first, one per
+row) and are hidden from search engines (their own site sends
+`X-Robots-Tag: noindex`). Their
 pages fetch data from paths under their own shozbot.com prefix, and send
 visitors of the old `home-valuation-site.vercel.app` addresses across with the
 same hostname-guarded redirect the other apps use. Their source is the private
