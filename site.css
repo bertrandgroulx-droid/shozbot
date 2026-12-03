@@ -616,3 +616,10 @@ a { color: var(--mohawk); }
 .lost h1 { font-family: var(--font-display); font-size: 2rem; margin: 16px 0 0; }
 .lost p { margin: 0; color: var(--muted); }
 .lost .home { margin-top: 20px; font-family: var(--font-display); font-weight: 500; }
+
+/* The two property-value cards under Statterbrain: a little space between the
+   featured card and their row. */
+.grid--technical {
+  margin-top: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+}
