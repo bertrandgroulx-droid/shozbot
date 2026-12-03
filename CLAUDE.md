@@ -67,6 +67,20 @@ visitors of the old `home-valuation-site.vercel.app` addresses across with the
 same hostname-guarded redirect the other apps use. Their source is the private
 `home-valuation` and `home-valuation-site` repos.
 
+**Property apps: what changed (news from the home-valuation project).** The
+Seattle and Calgary apps are built in a separate Claude project, which adds a
+line here after each change that reaches the live site, newest first. Read it
+before touching their rewrites or homepage cards. The full detail is in the
+commit history of `home-valuation-site`.
+
+- 2026-12-03: The Winnipeg version is retired for good, at Bertrand's request.
+  It was taken off `home-valuation-site` (`/winnipeg` now returns "not valid")
+  and its data deleted. Never add a Winnipeg app, card, rewrite or link here.
+- 2026-12-03: Both apps moved under shozbot.com (`/real-estate-poc-seattle/`
+  and `/calgary-property-assessment-explainer/`); share links point here and
+  old vercel.app links forward. Both have a first-visit "How would you like to
+  start?" choice (Guide or Full app; `?fresh=1` shows it again).
+
 **Bridge rewrites `/calgary/{allhomes.json,homes/*,cityavg/*}` and `/kc/*`**
 (2026-12-03): the pages as first served under shozbot still fetch their data
 from those root paths. Once both pages fetch from their own prefix, these can
