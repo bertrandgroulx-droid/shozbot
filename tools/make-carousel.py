@@ -185,7 +185,13 @@ def slide_close(n, total, spec, deck):
     y = text_block(d, (MARGIN, 100 if W < H else 72), spec["title"], font("Karla-Medium.ttf", 80 if W < H else 64), INK, W - 2 * MARGIN, 90 if W < H else 74)
     for para in spec["sub"]:
         y = text_block(d, (MARGIN, y + 28), para, f_sub, MUTED, width, 60 if W < H else 50)
-    tracked(d, (MARGIN, y + 52), deck["url"], font("JetBrainsMono-Bold.ttf", 40), INK, -40 * 0.02)
+    if deck.get("url_break"):
+        # A long address breaks after the host so it clears the robot.
+        host, path = deck["url"].split("/", 1)
+        tracked(d, (MARGIN, y + 52), host + "/", font("JetBrainsMono-Bold.ttf", 40), INK, -40 * 0.02)
+        tracked(d, (MARGIN, y + 52 + 50), path, font("JetBrainsMono-Bold.ttf", 28), INK, -28 * 0.02)
+    else:
+        tracked(d, (MARGIN, y + 52), deck["url"], font("JetBrainsMono-Bold.ttf", 40), INK, -40 * 0.02)
     im.paste(robot, (W - MARGIN - robot.width + 40, H - FOOT - 20 - rh), robot)
 
     d.text((MARGIN, H - FOOT - 50), "Handmade apps for curious minds", font=font("Karla-Medium.ttf", 30), fill=MUTED)
@@ -281,6 +287,60 @@ DECKS = {
              "title": "A free teaching tool for type-well curve work.",
              "sub": ["Companion to the Type-Well Curve Fundamentals course at SAGA Wisdom. Sessions save as files you own. No account, no upload: the data never leaves your computer.",
                      "Six short videos, one per tool, on the Shozbot YouTube channel."]},
+        ],
+    },
+    "calgary": {
+        "app": "Calgary property assessment explainer",
+        "url": "shozbot.com/calgary-property-assessment-explainer",
+        # A desktop app, so square slides like Statterbrain's. The shots are
+        # panels of the live app at 1440x900, 2x, captured by element with
+        # Playwright (scratch script, 2026-12-03): the full page is 4,100px
+        # tall, so one panel per slide is the only way the numbers read. The
+        # property is 3820 3 Av SW, Spruce Cliff, Bertrand's pick (for sale at
+        # the time). Panels carry their own card edge, so `plain` skips the
+        # rounded corners and hairline. The compare slide is the app's own
+        # example pair, not his property.
+        "size": (1080, 1080),
+        "robot_height": 340,
+        "url_break": True,
+        "trim": (0, 0),
+        "slides": [
+            {"kind": "cover", "file": "explore-map.png", "plain": True,
+             "title": "Calgary property assessment explainer",
+             "sub": "Every detached property in Calgary on one map, about 304,000 of them, coloured by the City\u2019s 2026 assessed value. Pick any one and see what the number is made of.",
+             "shot": "the city map"},
+            {"file": "where.png", "plain": True,
+             "title": "One property, its comparables, twenty years of value",
+             "sub": "3820 3 Avenue SW, Spruce Cliff: the eight comparables around it, and the City\u2019s value since 2004 against the typical Calgary property.",
+             "shot": "where it is"},
+            {"file": "estimate.png", "plain": True,
+             "title": "The estimate against the City\u2019s value",
+             "sub": "Estimated $737k, assessed $768k: 4.1% apart, inside the 80% prediction interval. Split into land, 59%, and building, 41%.",
+             "shot": "the estimate panel"},
+            {"file": "factors-land.png", "plain": True,
+             "title": "Why it differs from its comparables: land",
+             "sub": "The City values the eight comparables at $767k on average and this property at $768k. Land comes in $40k below them, factor by factor: a smaller lot, the location, what is nearby.",
+             "shot": "the land factor bars"},
+            {"file": "factors-building.png", "plain": True,
+             "title": "Why it differs from its comparables: building",
+             "sub": "Building comes in $9k above the comparables: a 739 sq ft detached garage adds $34k, offset by one storey, a 1959 build, no basement permit and no additions on record.",
+             "shot": "the building factor bars"},
+            {"file": "unexplained.png", "plain": True,
+             "title": "The unexplained difference",
+             "sub": "What is left once every factor is counted: here $31k, 4.1% of the City\u2019s value, a small difference. The chart puts it against every property in the city.",
+             "shot": "the unexplained panel"},
+            {"file": "compare.png", "plain": True,
+             "title": "Compare two properties",
+             "sub": "Two properties 294 m apart, one at $656k and one at $5.01M, with the same bars side by side to show what makes the gap. Pick any two.",
+             "shot": "the comparison"},
+            {"file": "trust-avp.png", "plain": True,
+             "title": "How far to trust it",
+             "sub": "Tested on 12,151 properties the model never saw. R\u00b2 of 0.93 on log value; typical error 3.9%; 84% of City values inside the 80% interval.",
+             "shot": "City value against estimate"},
+            {"kind": "close",
+             "title": "Open data, not an official value.",
+             "sub": ["Built on the City of Calgary\u2019s 2026 assessment roll. A guide to what drives a property\u2019s number, split into land and building and compared with its neighbours. Not the City\u2019s figure and not a sale price.",
+                     "Free, no sign-up, nothing to install. Best on a desktop."]},
         ],
     },
     "puzzling": {
