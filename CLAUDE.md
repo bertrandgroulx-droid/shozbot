@@ -67,6 +67,11 @@ visitors of the old `home-valuation-site.vercel.app` addresses across with the
 same hostname-guarded redirect the other apps use. Their source is the private
 `home-valuation` and `home-valuation-site` repos.
 
+**Bridge rewrites `/calgary/{allhomes.json,homes/*,cityavg/*}` and `/kc/*`**
+(2026-12-03): the pages as first served under shozbot still fetch their data
+from those root paths. Once both pages fetch from their own prefix, these can
+go — check the live pages' fetch paths first.
+
 **A rewrite is a shop window, not a copy.** Vercel fetches each app from
 GitHub Pages on every request and serves it under shozbot.com. Two consequences
 people get wrong:

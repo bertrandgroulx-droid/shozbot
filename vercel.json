@@ -167,6 +167,18 @@
     {
       "source": "/calgary-property-assessment-explainer/:path*",
       "destination": "https://home-valuation-site.vercel.app/calgary/:path*"
+    },
+    {
+      "source": "/calgary/allhomes.json",
+      "destination": "https://home-valuation-site.vercel.app/calgary/allhomes.json"
+    },
+    {
+      "source": "/calgary/:dir(homes|cityavg)/:file",
+      "destination": "https://home-valuation-site.vercel.app/calgary/:dir/:file"
+    },
+    {
+      "source": "/kc/:path*",
+      "destination": "https://home-valuation-site.vercel.app/kc/:path*"
     }
   ],
   "headers": [
