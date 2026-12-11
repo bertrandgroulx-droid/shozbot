@@ -77,6 +77,9 @@ line here after each change that reaches the live site, newest first. Read it
 before touching their rewrites or homepage cards. The full detail is in the
 commit history of `home-valuation-site`.
 
+- 2026-12-11: Seattle map now matches Calgary's: scroll or pinch to zoom,
+  "Zoom to a box", dots grow with zoom, faster hover. No change to its address
+  or data files.
 - 2026-12-03: Calgary map works more like Google Maps: scroll or pinch to zoom,
   drag anywhere to move, a clearer "Zoom to a box", dots that grow as you zoom.
   Nothing changed on shozbot.com itself.
