@@ -77,6 +77,9 @@ line here after each change that reaches the live site, newest first. Read it
 before touching their rewrites or homepage cards. The full detail is in the
 commit history of `home-valuation-site`.
 
+- 2026-12-11: Calgary property list shows appeal details (result, original and
+  after-appeal values) when "Appealed properties only" is ticked, and has a
+  "Download this list" button. Nothing changed on shozbot.com itself.
 - 2026-12-11: Calgary map draws every property dot the same size (the test
   properties used to look slightly bigger). Nothing changed on shozbot.com itself.
 - 2026-12-11: Seattle map now matches Calgary's: scroll or pinch to zoom,
