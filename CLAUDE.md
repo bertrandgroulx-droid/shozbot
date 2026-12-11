@@ -77,6 +77,10 @@ line here after each change that reaches the live site, newest first. Read it
 before touching their rewrites or homepage cards. The full detail is in the
 commit history of `home-valuation-site`.
 
+- 2026-12-11: Calgary property list sorts by clicking column headings, has a
+  Community column and appeal columns on every list; the map's hover card names
+  any appeal and a "Clear map selection" button sits top right. Nothing changed
+  on shozbot.com itself.
 - 2026-12-11: Calgary property list shows appeal details (result, original and
   after-appeal values) when "Appealed properties only" is ticked, and has a
   "Download this list" button. Nothing changed on shozbot.com itself.
