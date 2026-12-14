@@ -77,6 +77,9 @@ line here after each change that reaches the live site, newest first. Read it
 before touching their rewrites or homepage cards. The full detail is in the
 commit history of `home-valuation-site`.
 
+- 2026-12-14: Calgary property details page and the guide's property heading
+  show the property tax (2026, and 2027 if the value stays the same). Nothing
+  changed on shozbot.com itself.
 - 2026-12-14: Calgary page shows an estimated 2027 property tax for each
   property if its City value stayed the same (list column, download, map
   hover, notes), from the City's approved 2027 budget. Nothing changed on
