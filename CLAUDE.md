@@ -77,6 +77,9 @@ line here after each change that reaches the live site, newest first. Read it
 before touching their rewrites or homepage cards. The full detail is in the
 commit history of `home-valuation-site`.
 
+- 2026-12-14: Calgary property details page and guide show how the property
+  tax splits between the City and the provincial school tax, 2026 and 2027
+  (2027 school part marked as an estimate). Nothing changed on shozbot.com itself.
 - 2026-12-14: Calgary property details page and the guide's property heading
   show the property tax (2026, and 2027 if the value stays the same). Nothing
   changed on shozbot.com itself.
