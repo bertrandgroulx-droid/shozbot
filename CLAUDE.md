@@ -77,6 +77,9 @@ line here after each change that reaches the live site, newest first. Read it
 before touching their rewrites or homepage cards. The full detail is in the
 commit history of `home-valuation-site`.
 
+- 2026-12-14: Calgary tax bars gain a third bar: 2027 tax if the property's
+  value drops 2.5%, as the City expects for the typical house. Nothing changed
+  on shozbot.com itself.
 - 2026-12-14: Calgary 2027 tax explanation rewritten to start from the
   City's 12.9% and say plainly who pays more or less than that. Nothing
   changed on shozbot.com itself.
