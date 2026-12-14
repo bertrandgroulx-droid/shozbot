@@ -77,6 +77,9 @@ line here after each change that reaches the live site, newest first. Read it
 before touching their rewrites or homepage cards. The full detail is in the
 commit history of `home-valuation-site`.
 
+- 2026-12-14: Calgary 2027 tax explanation rewritten to start from the
+  City's 12.9% and say plainly who pays more or less than that. Nothing
+  changed on shozbot.com itself.
 - 2026-12-14: Calgary property details page always shows the tax
   explanation under the tax bars (no longer behind an (i)). Nothing changed on
   shozbot.com itself.
