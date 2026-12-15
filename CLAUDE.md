@@ -77,6 +77,9 @@ line here after each change that reaches the live site, newest first. Read it
 before touching their rewrites or homepage cards. The full detail is in the
 commit history of `home-valuation-site`.
 
+- 2026-12-15: Calgary guide has property tax as its own step 3, between
+  "Select a property" and the walkthrough, now called "Explain assessment"
+  (step 4); Compare two is step 5. Nothing changed on shozbot.com itself.
 - 2026-12-14: Calgary guide shows the written tax explanation under its tax
   bars, as the full app does. Nothing changed on shozbot.com itself.
 - 2026-12-14: Calgary tax section has a "Calgary Tax Changes Explained" button
