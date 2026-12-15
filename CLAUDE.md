@@ -824,6 +824,18 @@ tenth app.
 keeps working with scripts off. The default disclosure triangle is replaced
 with a `+` / `−` in the mohawk colour.
 
+### The LinkedIn link in the footer (2026-12-15)
+
+Bertrand's ask: a way off the homepage to the studio's LinkedIn page,
+<https://www.linkedin.com/company/shozbot/> (his address, confirmed). It is
+the "in" mark drawn inline with the words **Shozbot on LinkedIn** beside it,
+on a line of its own under the address (`.footer .social`, a `fit-content`
+flex row so it never shares a line with "Say hello"). The mark takes the text
+colour, so it goes mohawk on hover with the words. The footer's "Made by
+Bertrand" still goes to his personal profile; this is the page the carousels
+are posted from. Checked at 1280 and 390px, light and dark. It shipped hidden
+for a few minutes while the address was confirmed; the `hidden` is gone.
+
 ### The Statterbrain card carries two links, and is not an `<a>`
 
 The card's description names **type-well curve work** as what the app is for,
