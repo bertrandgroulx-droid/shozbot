@@ -597,6 +597,18 @@ a { color: var(--mohawk); }
 .footer a { color: inherit; text-decoration-color: var(--mohawk); }
 .footer a:hover { color: var(--mohawk); }
 
+/* The LinkedIn link: the mark and the words on one line of their own under the
+   address. The mark takes the text colour, so it goes mohawk on hover with the
+   words, and it is sized to the x-height so it reads as part of the line. */
+.footer .social {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 7px;
+  margin-top: 6px;
+}
+.footer .social svg { width: 17px; height: 17px; fill: currentColor; flex: none; }
+
 /* ---------- 404 ------------------------------------------------------- */
 .lost {
   min-height: 82vh;
