@@ -30,6 +30,15 @@
      site asks you for nothing. Numbers live at https://shozbot.goatcounter.com.
      Loaded async, so a slow or blocked counter never delays the page — and if
      it fails to load, nothing else notices. -->
+<!-- Every miss is counted as one page, /404, with the address that was asked
+     for kept as the title. Bots walk every domain with stock lists of paths
+     (/product/..., /news/....html), and each one used to take a line of its own
+     in the GoatCounter list under this page's title; collapsed, the real pages
+     keep the list and the misses are still counted. The settings have to be
+     set before count.js runs, so this comes first. -->
+<script>
+  window.goatcounter = { path: '/404', title: 'Not found: ' + location.pathname };
+</script>
 <script data-goatcounter="https://shozbot.goatcounter.com/count"
         async src="https://gc.zgo.at/count.js"></script>
 </body>

@@ -1070,6 +1070,16 @@ only one with a build step.
   **All nine apps are counted too**, through `kit/kit.js` rather than a
   snippet pasted into each. Paths separate them automatically, so
   `/mogo/` and `/word-ninja/` show up as distinct pages.
+
+  **The 404 page counts every miss as one line, `/404`** (2026-12-20,
+  Bertrand's pick after seeing the list fill with `/product/…` and
+  `/news/….html` addresses titled "Nothing here — Shozbot"). Those are bots
+  walking the domain with stock path lists, probably from a previous owner's
+  site shape; each miss used to take its own line. `window.goatcounter =
+  { path: '/404', title: 'Not found: ' + location.pathname }` is set before
+  `count.js` loads, so the requested address survives as the title and the
+  misses are still counted. The alternative, not counting the 404 at all,
+  was passed over so a broken real link still shows.
 - **The share preview works** — Bertrand pasted shozbot.com into a message on
   2026-10-10 and the card showed. `assets/og.png` and the meta tags stand.
 - **Mapbox: usage alerts are set** (Bertrand, 2026-10-10), so the card on the
