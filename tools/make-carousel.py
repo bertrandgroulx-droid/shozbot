@@ -317,12 +317,14 @@ DECKS = {
              "title": "The estimate against the City\u2019s value",
              "sub": "Estimated $737k, assessed $768k: 4.1% apart, inside the 80% prediction interval. Split into land, 59%, and building, 41%.",
              "shot": "the estimate panel"},
-            # The building half of this chart was a slide of its own until
-            # 2026-12-22 (Bertrand: drop it); the land half stands for both.
             {"file": "factors-land.png", "plain": True,
-             "title": "Why it differs from its comparables",
-             "sub": "The City values the eight comparables at $767k on average and this property at $768k. Land comes in $40k below them and building $9k above, factor by factor: a smaller lot, the location, a detached garage.",
+             "title": "Why it differs from its comparables: land",
+             "sub": "The City values the eight comparables at $767k on average and this property at $768k. Land comes in $40k below them, factor by factor: a smaller lot, the location, what is nearby.",
              "shot": "the land factor bars"},
+            {"file": "factors-building.png", "plain": True,
+             "title": "Why it differs from its comparables: building",
+             "sub": "Building comes in $9k above the comparables: a 739 sq ft detached garage adds $34k, offset by one storey, a 1959 build, no basement permit and no additions on record.",
+             "shot": "the building factor bars"},
             {"file": "unexplained.png", "plain": True,
              "title": "The unexplained difference",
              "sub": "What is left once every factor is counted: here $31k, 4.1% of the City\u2019s value, a small difference. The chart puts it against every property in the city.",
