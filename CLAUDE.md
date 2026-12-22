@@ -1320,6 +1320,16 @@ only one with a build step.
   repo root and screenshot that page to redraw it, e.g. after a tenth game).
   The studio's own `assets/og.png` is unchanged.
 
+  **The Puzzling games need a schedule file per year, and 2027's was missing
+  as of 2026-12-22.** Each game serves `daily-2026.js` and the shell loads
+  `daily-<year>.js` for today; with none, `setFor` returns null and the game
+  opens on Random puzzles with no message. Checked live: all nine 404 on
+  `daily-2027.js`. A note went to the Puzzling chat asking for the nine
+  files before 1 January and a visible fallback line. **The studio's five
+  daily games need nothing for a new year**: `kit/daily.js` seeds from the
+  date, and Word Square reshuffles its bank per year from a seed. Check the
+  nine `daily-<year>.js` files again each December.
+
   **The Puzzling games put every clue on a warm paper card** (that chat,
   2026-10-24, Bertrand's pick from mock-ups): light `#faf5ec` with labels in
   `#7a5a2e`, dark `#26211a` with `#d9b98a`. It is a surface tint so the clue
